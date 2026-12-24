@@ -16,7 +16,7 @@ I'm a BS Financial Mathematics graduate from the University of Karachi, speciali
 
 | Stage | Project | Focus & Methodology |
 | :--- | :--- | :--- |
-| **1. National Market** | **PSX Blue-Chip Risk & Return** *(In Progress)* | Volatility, Sharpe Ratio (KIBOR-adjusted), and Beta modeling on KSE-100 equities |
+| **1. National Market** | **PSX Blue-Chip Risk & Return** *(Completed)* | Volatility, Sharpe Ratio (KIBOR-adjusted), and Beta modeling on KSE-100 equities |
 | **2. Global Markets** | **Multi-Asset Portfolio Optimizer** *(Planned)* | Monte Carlo simulation & Efficient Frontier modeling across global equities & commodities |
 | **3. Korean Market** | **Industrial Supply-Chain Risk Model** *(Capstone)* | Modeling oil/macro shock impacts on Korean industrial & energy conglomerates |
 
