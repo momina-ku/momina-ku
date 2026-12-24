@@ -1,8 +1,6 @@
 ## Hi, I'm Momina 👋
 
-I'm a Financial Mathematics student at the University of Karachi (final year), deeply interested in data analysis and what financial data can actually tell you when you dig into it the right way.
-
-My degree gives me a strong base in probability, statistics, econometrics, and numerical methods. I pair that with hands-on Python work Pandas, NumPy, Matplotlib, Seaborn and Excel for financial modeling. I care a lot about making data make sense, not just running code on it.
+I'm a BS Financial Mathematics graduate from the University of Karachi, specializing in quantitative finance, risk modeling, and data analytics. My degree gives me a strong foundation in probability, stochastic processes, econometrics, and numerical methods.which I pair with Python to turn complex financial data into actionable risk insights.
 
 ---
 
@@ -16,23 +14,21 @@ My degree gives me a strong base in probability, statistics, econometrics, and n
 
 ### 📂 Projects
 
-| Project | What it's about |
-|---------|----------------|
-| 📊 PSX Stock EDA | Exploring price trends & returns in Pakistan's stock market |
-| 📉 Pakistan Inflation Visualizer | Breaking down CPI trends from SBP open data |
-| 🧮 Loan Amortization Tool | Payment schedules and interest clear and clean |
+| Stage | Project | Focus & Methodology |
+| :--- | :--- | :--- |
+| **1. National Market** | **PSX Blue-Chip Risk & Return** *(In Progress)* | Volatility, Sharpe Ratio (KIBOR-adjusted), and Beta modeling on KSE-100 equities |
+| **2. Global Markets** | **Multi-Asset Portfolio Optimizer** *(Planned)* | Monte Carlo simulation & Efficient Frontier modeling across global equities & commodities |
+| **3. Korean Market** | **Industrial Supply-Chain Risk Model** *(Capstone)* | Modeling oil/macro shock impacts on Korean industrial & energy conglomerates |
 
 Projects are in progress — more coming soon.
 
 ---
 
 ### 📌 Currently learning
-Time series analysis, building visualizations that actually communicate something, and getting better at documenting my work properly.
-
----
+Quantitative Risk Modeling, Time-Series Econometrics, and Korean Language (TOPIK) — building financial visualizations that communicate clear insights and documenting my research properly.
 
 ### 🤝 Open to
-Collaborating on data or finance-related projects · Internship opportunities in Karachi · Connecting with people working in data, finance, or FinTech.
+Collaborating on quantitative finance & risk analytics projects, research opportunities, and connecting with professionals working in data, FinTech, and Financial Engineering.
 
 Feel free to reach out — always happy to connect!
 
