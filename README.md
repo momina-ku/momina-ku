@@ -6,9 +6,9 @@ I'm a BS Financial Mathematics graduate from the University of Karachi, speciali
 
 ### 🛠️ What I work with
 
-- **Python** — Pandas, NumPy, Matplotlib, Seaborn
-- **Excel** — financial analysis & modeling
-- **Jupyter Notebook** — where most of my work lives
+- **Python:** Pandas, NumPy, Matplotlib, Seaborn
+- **Excel:** financial analysis & modeling
+- **Jupyter Notebook:** where most of my work lives
 
 ---
 
@@ -20,17 +20,17 @@ I'm a BS Financial Mathematics graduate from the University of Karachi, speciali
 | **2. Global Markets** | **Multi-Asset Portfolio Optimizer** *(Planned)* | Monte Carlo simulation & Efficient Frontier modeling across global equities & commodities |
 | **3. Korean Market** | **Industrial Supply-Chain Risk Model** *(Capstone)* | Modeling oil/macro shock impacts on Korean industrial & energy conglomerates |
 
-Projects are in progress — more coming soon.
+Projects are in progress, more coming soon.
 
 ---
 
 ### 📌 Currently learning
-Quantitative Risk Modeling, Time-Series Econometrics, and Korean Language (TOPIK) — building financial visualizations that communicate clear insights and documenting my research properly.
+Quantitative Risk Modeling, Time-Series Econometrics, and Korean Language (TOPIK). Building financial visualizations that communicate clear insights and documenting my research properly.
 
 ### 🤝 Open to
 Collaborating on quantitative finance & risk analytics projects, research opportunities, and connecting with professionals working in data, FinTech, and Financial Engineering.
 
-Feel free to reach out — always happy to connect!
+Feel free to reach out, Always happy to connect!
 
 
 
