@@ -1,36 +1,28 @@
-## Hi, I'm Momina 👋
+Hi, I'm Momina 👋
 
-I'm a BS Financial Mathematics graduate from the University of Karachi, specializing in quantitative finance, risk modeling, and data analytics. My degree gives me a strong foundation in probability, stochastic processes, econometrics, and numerical methods.which I pair with Python to turn complex financial data into actionable risk insights.
+I'm a **BS Financial Mathematics graduate** from the University of Karachi, with a Data Science certification from NED University. I care a lot about making data make sense, not just running code on it. Right now I'm building my foundation in Python, data analysis, and basic financial modeling step by step.
 
----
+-----
 
-### 🛠️ What I work with
+**🛠️ Tools & Skills**
 
-- **Python:** Pandas, NumPy, Matplotlib, Seaborn
-- **Excel:** financial analysis & modeling
-- **Jupyter Notebook:** where most of my work lives
+• **Languages:** Python, SQL (Basic)
 
----
+• **Libraries:** Pandas, NumPy, Matplotlib
 
-### 📂 Projects
+• **Focus Areas:** Data Cleaning, Exploratory Data Analysis (EDA), Basic Statistics & Financial Math
 
-| Stage | Project | Focus & Methodology |
-| :--- | :--- | :--- |
-| **1. National Market** | **PSX Blue-Chip Risk & Return** *(Completed)* | Volatility, Sharpe Ratio (KIBOR-adjusted), and Beta modeling on KSE-100 equities |
-| **2. Global Markets** | **Multi-Asset Portfolio Optimizer** *(Planned)* | Monte Carlo simulation & Efficient Frontier modeling across global equities & commodities |
-| **3. Korean Market** | **Industrial Supply-Chain Risk Model** *(Capstone)* | Modeling oil/macro shock impacts on Korean industrial & energy conglomerates |
+----
 
-Projects are in progress, more coming soon.
+**📌 Currently Learning**
 
----
+Python for Data Analysis and Financial Math Applications — focusing on writing clean, readable code and explaining insights clearly.
 
-### 📌 Currently learning
-Quantitative Risk Modeling, Time-Series Econometrics, and Korean Language (TOPIK). Building financial visualizations that communicate clear insights and documenting my research properly.
+----
 
-### 🤝 Open to
-Collaborating on quantitative finance & risk analytics projects, research opportunities, and connecting with professionals working in data, FinTech, and Financial Engineering.
+**🤝 Open to**
 
-Feel free to reach out, Always happy to connect!
+Connecting with people in data analytics, FinTech, and quantitative finance, or collaborating on data projects.
 
 
 
